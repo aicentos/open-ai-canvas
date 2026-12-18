@@ -16,8 +16,8 @@ import (
 )
 
 const (
-	DefaultURL      = "https://ai.yingce.tv/v1/catalog.json"
-	DefaultLogoBase = "https://ai.yingce.tv"
+	DefaultURL      = "https://aicentos.com/v1/catalog.json"
+	DefaultLogoBase = "https://aicentos.com"
 	// 只有管理员打开目录时才会读取；超过该时间按需同步刷新一次。
 	staleAfter = 5 * time.Minute
 )

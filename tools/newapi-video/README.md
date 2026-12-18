@@ -38,7 +38,7 @@ docker build -t new-api:rc.52-yingce-video /tmp/new-api-video-src
 }
 ```
 
-支持文本和 URL 参考素材（`images`、`videos`、`audios`），支持 `input.media` 与 `parameters` 的常用宇熙写法。参考素材能力和数量限制由具体上游模型决定。按秒模型需要给出时长，多分辨率价格需要给出分辨率或可识别的像素尺寸。一次提交生成一条视频。成功响应中的 `video_url` 是 `https://api.yingce.tv/v1/videos/{id}/content`，下载时使用与查询任务相同的 Bearer 鉴权。
+支持文本和 URL 参考素材（`images`、`videos`、`audios`），支持 `input.media` 与 `parameters` 的常用宇熙写法。参考素材能力和数量限制由具体上游模型决定。按秒模型需要给出时长，多分辨率价格需要给出分辨率或可识别的像素尺寸。一次提交生成一条视频。成功响应中的 `video_url` 是 `https://aicentos.com/v1/videos/{id}/content`，下载时使用与查询任务相同的 Bearer 鉴权。
 
 ## 专项验证
 

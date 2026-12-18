@@ -102,7 +102,7 @@ export const protocols = { openai_video: {
   },
   render(ctx, task) {
     const result = {};
-    if (task.status === 'SUCCESS') result.video_url = 'https://api.yingce.tv/v1/videos/' + encodeURIComponent(task.task_id) + '/content';
+    if (task.status === 'SUCCESS') result.video_url = 'https://aicentos.com/v1/videos/' + encodeURIComponent(task.task_id) + '/content';
     if (task.status === 'FAILURE') result.error = { message: videoFailureMessage(task.data) };
     return result;
   },

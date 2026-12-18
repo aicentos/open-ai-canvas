@@ -30,14 +30,14 @@
   ],
   "providers": [
     {
-      "website": "https://api.yingce.tv/pricing",
+      "website": "https://aicentos.com/pricing",
       "startsAt": "2026-10-20T16:29:07+08:00",
       "permanent": true,
       "connection": {
-        "baseUrl": "https://api.yingce.tv"
+        "baseUrl": "https://aicentos.com"
       },
-      "id": "yingce",
-      "name": "影策中转站 · 视频+生图",
+      "id": "aicentos",
+      "name": "Aicentos · 视频+生图",
       "tags": [
         "official",
         "video",
@@ -46,12 +46,12 @@
       "rank": 0,
       "summary": "8 个 Seedance 视频模型和 8 个生图模型。创建 API 令牌时请选择“图片+视频分组”。",
       "keyGuide": {
-        "url": "https://api.yingce.tv/console/token",
+        "url": "https://aicentos.com/console/token",
         "steps": [
-          "登录影策中转站 https://api.yingce.tv，进入控制台的“API 令牌”页面。",
+          "登录Aicentos https://aicentos.com，进入控制台的“API 令牌”页面。",
           "创建 API 令牌，分组选择“图片+视频分组”。",
-          "复制该 Key，在“影策中转站 · 视频+生图”渠道中填写；如启用模型限制，请勾选所需全部模型。",
-          "国模需要另建“国模”分组的 Key，并在“影策中转站 · 国模”渠道中单独填写。",
+          "复制该 Key，在“Aicentos · 视频+生图”渠道中填写；如启用模型限制，请勾选所需全部模型。",
+          "国模需要另建“国模”分组的 Key，并在“Aicentos · 国模”渠道中单独填写。",
           "Seedance 视频使用 newapi-channel-1 协议，按模型和分辨率按秒或按条计费。",
           "Nano Banana 系列使用 Gemini 生图，其他图片模型使用 OpenAI 生图；价格以模型广场为准。"
         ],
@@ -3368,14 +3368,14 @@
       ]
     },
     {
-      "website": "https://api.yingce.tv/pricing",
+      "website": "https://aicentos.com/pricing",
       "startsAt": "2026-10-20T16:29:07+08:00",
       "permanent": true,
       "connection": {
-        "baseUrl": "https://api.yingce.tv"
+        "baseUrl": "https://aicentos.com"
       },
       "id": "yingce-guomo",
-      "name": "影策中转站 · 国模",
+      "name": "Aicentos · 国模",
       "tags": [
         "official",
         "domestic",
@@ -3384,13 +3384,13 @@
       "rank": 1,
       "summary": "国模分组：DeepSeek、GLM 全部 3 个文本模型；创建令牌时请选择“国模”。",
       "keyGuide": {
-        "url": "https://api.yingce.tv/console/token",
+        "url": "https://aicentos.com/console/token",
         "steps": [
-          "登录影策中转站 https://api.yingce.tv，进入控制台的“API 令牌”页面。",
+          "登录Aicentos https://aicentos.com，进入控制台的“API 令牌”页面。",
           "创建一个独立 API Key（令牌），分组选择“国模”，用于 DeepSeek 和 GLM 文本模型。",
-          "复制该 Key，在“影策中转站 · 国模”渠道中填写；如启用模型限制，请勾选全部国模。",
-          "视频和生图需要另建“特惠分组”的 Key，并在“影策中转站 · 视频+生图”渠道中单独填写。",
-          "文本模型使用 OpenAI Chat Completions 协议，接口地址为 https://api.yingce.tv。",
+          "复制该 Key，在“Aicentos · 国模”渠道中填写；如启用模型限制，请勾选全部国模。",
+          "视频和生图需要另建“特惠分组”的 Key，并在“Aicentos · 视频+生图”渠道中单独填写。",
+          "文本模型使用 OpenAI Chat Completions 协议，接口地址为 https://aicentos.com。",
           "价格已计入“国模”分组 0.12 倍率，按每百万 Token 展示；实际计费以模型广场为准。"
         ],
         "promo": "国模请选择“国模”分组；输入、输出及缓存价格已计入该分组倍率。"

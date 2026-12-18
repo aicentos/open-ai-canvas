@@ -2,6 +2,12 @@ name: Quality checks
 
 on:
   pull_request:
+    paths:
+      - "backend/**"
+      - "web/**"
+      - "plugin-packages/**"
+      - "yingce-agent/**"
+      - ".github/workflows/quality.yml"
   workflow_call:
 
 permissions:

@@ -50,7 +50,7 @@ Path(sys.argv[2]).write_text(text[:block.start('body')] + body + text[block.end(
 PY
 docker compose -f "$staged" config -q
 mv "$staged" compose.yml
-if docker compose up -d --no-deps --pull never --wait --wait-timeout 120 app && [[ $(running_version "$(docker compose ps -q app)") == "$version" ]] && curl --noproxy '*' -fsS --retry 3 --max-time 12 --resolve api.yingce.tv:443:127.0.0.1 https://api.yingce.tv/api/status | python3 -c 'import sys,json; r=json.load(sys.stdin); assert r["success"] and r["data"]["version"]==sys.argv[1]' "$version"; then
+if docker compose up -d --no-deps --pull never --wait --wait-timeout 120 app && [[ $(running_version "$(docker compose ps -q app)") == "$version" ]] && curl --noproxy '*' -fsS --retry 3 --max-time 12 --resolve aicentos.com:443:127.0.0.1 https://aicentos.com/api/status | python3 -c 'import sys,json; r=json.load(sys.stdin); assert r["success"] and r["data"]["version"]==sys.argv[1]' "$version"; then
     printf 'Deployed %s. Previous compose: %s\n' "$version" "$backup"
 else
     cp -p "$backup" compose.yml
