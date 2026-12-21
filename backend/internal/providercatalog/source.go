@@ -16,8 +16,8 @@ import (
 )
 
 const (
-	DefaultURL      = "https://aicentos.com/v1/catalog.json"
-	DefaultLogoBase = "https://aicentos.com"
+	DefaultURL      = "https://centfox.aicentos.com/v1/catalog.json"
+	DefaultLogoBase = "https://centfox.aicentos.com"
 	// 只有管理员打开目录时才会读取；超过该时间按需同步刷新一次。
 	staleAfter = 5 * time.Minute
 )
